@@ -1,191 +1,78 @@
-<img align="left" src="assets/visual-map.gif" width="408" alt="Dithered 1-bit portrait of Jason Dhaki dissolving into a particle swarm" />
+<img src="assets/banner.svg" width="100%" alt="Jason Dhaki: name and portrait woven into indigo cloth with a jamdani-style border" />
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/title-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/title-light.svg" />
-  <img src="assets/title-light.svg" width="420" alt="Hi, I'm Jason Dhaki 👋" />
-</picture>
+I build full-stack web apps and AI agents that know when to hand over to a person. I study Computer Science and Engineering at East West University in Dhaka, Bangladesh, and I'm open to internships and junior roles.
 
-<b>Full-Stack &amp; AI Automation Developer</b> · Dhaka, Bangladesh
+**[Portfolio](https://jasondhaki-dev.vercel.app/)** &nbsp;&nbsp; **[LinkedIn](https://www.linkedin.com/in/jason-dhaki/)** &nbsp;&nbsp; **[Email](mailto:jasondhaki05@gmail.com)**
 
-<a href="https://jasondhaki-dev.vercel.app/"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=3200&pause=900&color=38BDF8&vCenter=true&width=400&height=34&lines=I+ship+full-stack+web+apps+and+AI+agents;Python+%E2%80%A2+TypeScript+%E2%80%A2+FastAPI+%E2%80%A2+Next.js;Currently+building+an+MIS+for+an+NGO" alt="What I do" /></a>
+## What I've been making
 
-🎓 B.S. Computer Science &amp; Engineering, East West University (2028)<br/>
-🌍 Building <b>HB-IMIS</b> for HOPE Worldwide Bangladesh<br/>
-🤖 LLM pipelines, retrieval &amp; evidence-grounded AI<br/>
-💼 Open to internships &amp; junior roles
+<a href="https://github.com/jasondhaki/shelfsense"><img align="left" src="assets/motif-shelfsense.svg" width="128" alt="ShelfSense repository" /></a>
 
-<a href="https://jasondhaki-dev.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-38BDF8?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-<a href="https://www.linkedin.com/in/jason-dhaki/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://mail.google.com/mail/?view=cm&fs=1&to=jasondhaki05@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<img src="https://komarev.com/ghpvc/?username=jasondhaki&style=for-the-badge&color=38BDF8&label=PROFILE+VIEWS" alt="Profile views" />
+**[ShelfSense](https://github.com/jasondhaki/shelfsense)**<br/>Cuts grocery food waste by pricing and reordering fresh stock by its real condition, not its printed date. It threw away 64% less food across 40 simulated weeks. Built with a teammate.<br/><sub>Python, FastAPI, React, TypeScript, Gemini</sub><br/><a href="https://github.com/jasondhaki/shelfsense">Code</a> &nbsp;&nbsp; <a href="https://shelfsense-tau.vercel.app">Live site</a>
 
 <br clear="left"/>
 
----
+<a href="https://github.com/jasondhaki/OpsAgent"><img align="left" src="assets/motif-opsagent.svg" width="128" alt="OpsAgent repository" /></a>
 
-## 🧭 About
+**[OpsAgent](https://github.com/jasondhaki/OpsAgent)**<br/>A support agent for small shops that reads email in English, Bangla and Banglish and drafts the replies. Plain code, not the model, decides when a person must approve.<br/><sub>Next.js, TypeScript, Supabase, Gemini, Telegram</sub><br/><a href="https://github.com/jasondhaki/OpsAgent">Code</a>
 
-- 🤖 I work on **AI & automation**: LLM pipelines, retrieval, and evidence-grounded generation where every claim traces back to a source.
-- 🌍 Currently building **HB-IMIS**, an integrated management information system for **HOPE Worldwide Bangladesh** — education, school health and vocational programmes under one roof.
-- 🛍️ Also shipping a production **Next.js + Stripe storefront** for a family business that hand-makes jute and leather bags in Bangladesh.
-- 📱 Learning native Android with **Jetpack Compose + Material 3**.
-- 💬 Happy to talk about FastAPI, Postgres + pgvector, Next.js, or keeping an LLM honest.
-- 📫 **jasondhaki05@gmail.com**
+<br clear="left"/>
 
----
+<a href="https://github.com/jasondhaki/jhunus-craft"><img align="left" src="assets/motif-jhunus-craft.svg" width="128" alt="Jhunu's Craft repository" /></a>
 
-## 🛠️ Tech Stack
+**[Jhunu's Craft](https://github.com/jasondhaki/jhunus-craft)**<br/>The online shop for a family business selling handmade jute products from Bangladesh. Retail checkout, wholesale inquiries, and an admin panel to run it all.<br/><sub>Next.js, TypeScript, Prisma, Stripe</sub><br/><a href="https://github.com/jasondhaki/jhunus-craft">Code</a> &nbsp;&nbsp; <a href="https://jhunus-craft.vercel.app">Live site</a>
 
-<div align="center">
+<br clear="left"/>
 
-**Languages**
+<a href="https://github.com/jasondhaki/Fuel_Ops"><img align="left" src="assets/motif-fuel-ops.svg" width="128" alt="Fuel Ops repository" /></a>
 
-<img src="https://skillicons.dev/icons?i=python,ts,js,cpp,kotlin,html,css&theme=dark" alt="Languages" />
+**[Fuel Ops](https://github.com/jasondhaki/Fuel_Ops)**<br/>Forecasts when fuel stations will run dry and proposes shipments to approve. Kept 100% service over 4 simulated days, against 23% with no action. BUP CSE Fest 2026 finals.<br/><sub>Python, TypeScript, Docker</sub><br/><a href="https://github.com/jasondhaki/Fuel_Ops">Code</a>
 
-**Frontend**
+<br clear="left"/>
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,redux&theme=dark" alt="Frontend" />
+<a href="https://github.com/jasondhaki/UpworkGitHUBresumeAI"><img align="left" src="assets/motif-ai5k.svg" width="128" alt="AI5K Profile Intelligence repository" /></a>
 
-**Backend &amp; Data**
+**[AI5K Profile Intelligence](https://github.com/jasondhaki/UpworkGitHUBresumeAI)**<br/>Scores a freelancer's CV, GitHub and Upwork profile, then rewrites the title and overview. Every claim it writes traces back to a real source. Built with a teammate.<br/><sub>Python, FastAPI, Gemini, Docling</sub><br/><a href="https://github.com/jasondhaki/UpworkGitHUBresumeAI">Code</a> &nbsp;&nbsp; <a href="https://jasondhaki.github.io/UpworkGitHUBresumeAI/">Preview</a>
 
-<img src="https://skillicons.dev/icons?i=fastapi,nodejs,postgres,supabase,prisma,redis&theme=dark" alt="Backend" />
+<br clear="left"/>
 
-**Tools &amp; Platforms**
+<a href="https://github.com/jasondhaki/HOPEBangladeshIntegratedManagementInformationSystem"><img align="left" src="assets/motif-hb-imis.svg" width="128" alt="HB-IMIS repository" /></a>
 
-<img src="https://skillicons.dev/icons?i=git,github,docker,vercel,figma,linux,androidstudio&theme=dark" alt="Tools" />
+**[HB-IMIS](https://github.com/jasondhaki/HOPEBangladeshIntegratedManagementInformationSystem)**<br/>A management information system for HOPE Worldwide Bangladesh, for its education, health and vocational programmes. In progress, with the foundations in place.<br/><sub>Next.js, TypeScript, Postgres, Drizzle</sub><br/><a href="https://github.com/jasondhaki/HOPEBangladeshIntegratedManagementInformationSystem">Code</a>
 
-</div>
+<br clear="left"/>
 
----
+<a href="https://github.com/jasondhaki/HushApp"><img align="left" src="assets/motif-hush.svg" width="128" alt="Hush repository" /></a>
 
-## 🚀 Featured Projects
+**[Hush](https://github.com/jasondhaki/HushApp)**<br/>An Android app that switches your ringer to vibrate, silent or Do Not Disturb on a weekly schedule, then puts it back exactly as it was.<br/><sub>Kotlin, Jetpack Compose, Room, WorkManager</sub><br/><a href="https://github.com/jasondhaki/HushApp">Code</a>
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<br clear="left"/>
 
-### 🧠 AI5K — Profile Intelligence
-Extracts evidence-backed claims from CVs and GitHub repos, scores them against benchmarks, and rewrites profiles. **No claim ships without a traceable source span.**
+## More projects
 
-`FastAPI` `Pydantic` `Postgres + pgvector` `LLM` `Docker`
+| Project | What it is |
+| --- | --- |
+| [Habit Garden](https://github.com/jasondhaki/VirtualGardenHabitTracker) | Habit tracker where completed habits grow a shared pixel-art garden |
+| [EWU RollCall](https://github.com/jasondhaki/ewu-rollcall) | University attendance system in Oracle APEX, with 14 tables and an audit log |
+| [EWU Policy Expert](https://github.com/jasondhaki/Agentic_RAG_Project) | RAG agent that answers questions on university rules from the official PDFs |
+| [French learning app](https://github.com/jasondhaki/french-app) | Exercises, quizzes and vocabulary review from CEFR A1 to A2 |
+| [A-Level Economics agent](https://github.com/jasondhaki/A-Levels-Economics-AI-Agent) | AI tutor that answers and marks questions against the syllabus |
 
-[Repo](https://github.com/jasondhaki/ai5k-fiverr-upwork-engine)
+[See every repository](https://github.com/jasondhaki?tab=repositories)
 
-</td>
-<td width="50%" valign="top">
+## What I work with
 
-### 🏫 HB-IMIS — NGO Management System
-Integrated MIS for HOPE Worldwide Bangladesh covering education, co-curricular, school health and vocational programmes. Built from a client SRS.
+| Area | Tools |
+| --- | --- |
+| **Languages** | TypeScript, Python, JavaScript, Kotlin, SQL, C++ |
+| **Web** | Next.js, React, Tailwind CSS, Vite |
+| **Backend and data** | FastAPI, Node.js, Postgres, pgvector, Supabase, Prisma |
+| **AI** | Gemini, Groq, LangGraph, retrieval and evaluation |
+| **Tools** | Docker, GitHub Actions, Vercel, Figma, Android Studio |
 
-`Next.js` `TypeScript` `PostgreSQL` `Auth` `RBAC`
-
-[Repo](https://github.com/jasondhaki/HOPEBangladeshIntegratedManagementInformationSystem) · Client project
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🧵 Jhunu's Crafts — Storefront
-Production e-commerce storefront for a family workshop making handmade jute and leather bags: catalogue, cart, checkout and order flow.
-
-`Next.js` `TypeScript` `Stripe` `Tailwind`
-
-[Repo](https://github.com/jasondhaki/Jhunu-s-Craft-V2) · [Live](https://jhunus-crafts.vercel.app)
-
-</td>
-<td width="50%" valign="top">
-
-### 📚 A-Levels Economics AI Agent
-An AI tutor agent that answers and marks A-Level Economics questions against the syllabus.
-
-`Python` `LLM` `Prompt engineering`
-
-[Repo](https://github.com/jasondhaki/A-Levels-Economics-AI-Agent)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🇫🇷 French Learning App
-French learning web app taking learners from CEFR A1 to A2 with exercises, quizzes and vocabulary review.
-
-`React` `TypeScript` `Vite` `React Router` `Tailwind`
-
-[Repo](https://github.com/jasondhaki/french-app)
-
-</td>
-<td width="50%" valign="top">
-
-### 🤫 Hush — Android Ringer Scheduler
-Native Android app that switches to vibrate / silent / DND on a weekly schedule and reverts cleanly. Lightweight and battery-conscious.
-
-`Kotlin` `Jetpack Compose` `Material 3` `Room` `WorkManager`
-
-[Repo](https://github.com/jasondhaki/HushApp)
-
-</td>
-</tr>
-</table>
-
-<div align="center">
-<a href="https://github.com/jasondhaki?tab=repositories"><img src="https://img.shields.io/badge/See%20all%20repositories-1F2937?style=for-the-badge&logo=github&logoColor=white" alt="All repos" /></a>
-</div>
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=jasondhaki&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&theme=tokyonight&title_color=38BDF8&icon_color=38BDF8&bg_color=0D1117" alt="Stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jasondhaki&layout=compact&langs_count=8&hide_border=true&theme=tokyonight&title_color=38BDF8&bg_color=0D1117" alt="Top languages" />
-
-<br/><br/>
-
-<img src="https://streak-stats.demolab.com?user=jasondhaki&hide_border=true&theme=tokyonight&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" alt="Streak" />
-
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=jasondhaki&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=38BDF8&line=38BDF8&point=FFFFFF&area=true" alt="Activity graph" width="98%" />
-
-</div>
-
----
-
-## 🏆 Trophies
-
-<div align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=jasondhaki&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=6&margin-h=6" alt="Trophies" />
-</div>
-
----
-
-## 🐍 Contribution Graph
-
-<div align="center">
+## A year of commits
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jasondhaki/jasondhaki/output/snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jasondhaki/jasondhaki/output/snake.svg" />
-  <img alt="Snake eating my contributions" src="https://raw.githubusercontent.com/jasondhaki/jasondhaki/output/snake.svg" />
+  <img src="https://raw.githubusercontent.com/jasondhaki/jasondhaki/output/snake.svg" width="100%" alt="A snake eating its way through my GitHub contribution graph" />
 </picture>
-
-</div>
-
----
-
-<div align="center">
-
-### 💬 Let's build something
-
-Open to internships and junior roles in **AI &amp; Automation**, **Full-Stack**, **Web** and **App Development**.
-
-<a href="https://mail.google.com/mail/?view=cm&fs=1&to=jasondhaki05@gmail.com"><img src="https://img.shields.io/badge/Say%20hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://www.linkedin.com/in/jason-dhaki/"><img src="https://img.shields.io/badge/Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:203A43,100:0F2027&height=120&section=footer" width="100%" alt="" />
-
-</div>
